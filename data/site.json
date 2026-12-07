@@ -1,0 +1,121 @@
+{
+  "site": {
+    "session": {
+      "slots": [
+        [
+          11,
+          29
+        ],
+        [
+          48,
+          68
+        ],
+        [
+          85,
+          102
+        ]
+      ],
+      "lastWindowBudget": 96,
+      "rawChunkBytes": 91,
+      "nextTrackBytes": 36,
+      "calSummaryBytes": 54
+    },
+    "references": [
+      [
+        1,
+        18,
+        22,
+        11
+      ],
+      [
+        2,
+        20,
+        25,
+        12
+      ]
+    ],
+    "gridErrorCm": {
+      "coarse": 40,
+      "raw": 6
+    },
+    "compressionProfiles": [
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ]
+  },
+  "devices": [
+    {
+      "name": "observer",
+      "wire": "tcp",
+      "writable": true,
+      "width": 6,
+      "fields": "测线号、块号、表面高程厘米、姿态号、压缩档、世代",
+      "idle": [
+        71,
+        7,
+        503,
+        1,
+        1,
+        4
+      ],
+      "offset": 65524,
+      "maxErrorSeconds": 1
+    },
+    {
+      "name": "radio",
+      "wire": "http",
+      "writable": true,
+      "width": 5,
+      "fields": "窗口号、块号、发送字节、读回阶段、采用时基号",
+      "idle": [
+        1,
+        7,
+        52,
+        1,
+        11
+      ],
+      "offset": 65531,
+      "maxErrorSeconds": 2
+    },
+    {
+      "name": "target",
+      "wire": "tcp",
+      "writable": false,
+      "width": 5,
+      "fields": "靶标号、横纵坐标、适用时基号、有效标志",
+      "idle": [
+        1,
+        18,
+        22,
+        11,
+        1
+      ],
+      "offset": 2,
+      "maxErrorSeconds": 3
+    },
+    {
+      "name": "station",
+      "wire": "http",
+      "writable": true,
+      "width": 5,
+      "fields": "测线号、块号、实收字节、接收精度档、确认号",
+      "idle": [
+        71,
+        7,
+        52,
+        1,
+        41
+      ],
+      "offset": 9,
+      "maxErrorSeconds": 1
+    }
+  ]
+}
