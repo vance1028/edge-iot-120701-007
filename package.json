@@ -8,6 +8,8 @@
   "type": "module",
   "scripts": {
     "probe": "node bench/probe.mjs",
+    "shift": "node cli.mjs run",
+    "menu": "node cli.mjs menu",
     "test": "node --test"
   }
 }
